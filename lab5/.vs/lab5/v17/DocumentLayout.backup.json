@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab5.csproj|c:\\users\\\u0441\u0442\u0430\u0441\u0438\u043A\\source\\repos\\sharpy\\lab5\\lab 5\\services\\saladandloadertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab5.csproj|solutionrelative:lab 5\\services\\saladandloadertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|c:\\users\\\u0441\u0442\u0430\u0441\u0438\u043A\\source\\repos\\sharpy\\lab5\\lab 5\\services\\saladloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|solutionrelative:lab 5\\services\\saladloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|c:\\users\\\u0441\u0442\u0430\u0441\u0438\u043A\\source\\repos\\sharpy\\lab5\\lab 5\\services\\salad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|solutionrelative:lab 5\\services\\salad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|c:\\users\\\u0441\u0442\u0430\u0441\u0438\u043A\\source\\repos\\sharpy\\lab5\\lab 5\\models\\other\\dressing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|solutionrelative:lab 5\\models\\other\\dressing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|c:\\users\\\u0441\u0442\u0430\u0441\u0438\u043A\\source\\repos\\sharpy\\lab5\\lab 5\\models\\vegetables\\leafyvegetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|solutionrelative:lab 5\\models\\vegetables\\leafyvegetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|c:\\users\\\u0441\u0442\u0430\u0441\u0438\u043A\\source\\repos\\sharpy\\lab5\\lab 5\\models\\vegetables\\rootvegetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|solutionrelative:lab 5\\models\\vegetables\\rootvegetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|c:\\users\\\u0441\u0442\u0430\u0441\u0438\u043A\\source\\repos\\sharpy\\lab5\\lab 5\\models\\base\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|solutionrelative:lab 5\\models\\base\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|c:\\users\\\u0441\u0442\u0430\u0441\u0438\u043A\\source\\repos\\sharpy\\lab5\\lab 5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F087C378-0561-4737-8CBA-4A5D16DB4A44}|lab 5\\lab 5.csproj|solutionrelative:lab 5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SaladAndLoaderTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Services\\SaladAndLoaderTests.cs",
+              "RelativeDocumentMoniker": "lab 5\\Services\\SaladAndLoaderTests.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Services\\SaladAndLoaderTests.cs",
+              "RelativeToolTip": "lab 5\\Services\\SaladAndLoaderTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:47:21.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SaladLoader.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Services\\SaladLoader.cs",
+              "RelativeDocumentMoniker": "lab 5\\Services\\SaladLoader.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Services\\SaladLoader.cs",
+              "RelativeToolTip": "lab 5\\Services\\SaladLoader.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwC0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:44:11.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Salad.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Services\\Salad.cs",
+              "RelativeDocumentMoniker": "lab 5\\Services\\Salad.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Services\\Salad.cs",
+              "RelativeToolTip": "lab 5\\Services\\Salad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:43:59.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dressing.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Models\\Other\\Dressing.cs",
+              "RelativeDocumentMoniker": "lab 5\\Models\\Other\\Dressing.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Models\\Other\\Dressing.cs",
+              "RelativeToolTip": "lab 5\\Models\\Other\\Dressing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:43:30.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LeafyVegetable.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Models\\Vegetables\\LeafyVegetable.cs",
+              "RelativeDocumentMoniker": "lab 5\\Models\\Vegetables\\LeafyVegetable.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Models\\Vegetables\\LeafyVegetable.cs",
+              "RelativeToolTip": "lab 5\\Models\\Vegetables\\LeafyVegetable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:43:08.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RootVegetable.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Models\\Vegetables\\RootVegetable.cs",
+              "RelativeDocumentMoniker": "lab 5\\Models\\Vegetables\\RootVegetable.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Models\\Vegetables\\RootVegetable.cs",
+              "RelativeToolTip": "lab 5\\Models\\Vegetables\\RootVegetable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:42:52.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ingredient.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Models\\Base\\Ingredient.cs",
+              "RelativeDocumentMoniker": "lab 5\\Models\\Base\\Ingredient.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Models\\Base\\Ingredient.cs",
+              "RelativeToolTip": "lab 5\\Models\\Base\\Ingredient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:42:31.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Program.cs",
+              "RelativeDocumentMoniker": "lab 5\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0421\u0442\u0430\u0441\u0438\u043A\\source\\repos\\Sharpy\\lab5\\lab 5\\Program.cs",
+              "RelativeToolTip": "lab 5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwB8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:31:45.945Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

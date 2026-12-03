@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="xunit" Version="2.9.3" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Update="data\ingredients.txt">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </None>
